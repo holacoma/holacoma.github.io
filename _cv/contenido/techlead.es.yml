@@ -1,0 +1,99 @@
+archivo: CV_Ezequiel_Ramirez_TechLead
+idioma: es
+titulo_doc: "Ezequiel Ramírez García — Engineering Manager · Tech Lead — CV"
+nombre: ["Ezequiel Amador", "Ramírez García"]
+titular: ["Engineering Manager · Tech Lead", "Ruby on Rails · SaaS B2B"]
+etiquetas:
+  contacto: Contacto
+  perfil: Perfil profesional
+  experiencia: Experiencia profesional
+  idiomas: Idiomas
+  educacion: Educación
+contacto:
+  - { texto: "ezeram94@gmail.com", url: "mailto:ezeram94@gmail.com" }
+  - { texto: "linkedin.com/in/ezequiel-amador-ramirez-garcia", url: "https://www.linkedin.com/in/ezequiel-amador-ramirez-garcia/" }
+  - { texto: "holacoma.github.io", url: "https://holacoma.github.io/es/" }
+  - { texto: "Santiago, Chile" }
+
+perfil: >-
+  Engineering Manager con casi 10 años en desarrollo de software y más de 5 liderando equipos e
+  iniciativas técnicas en productos SaaS B2B para Latinoamérica: recursos humanos, nómina y
+  gestión de turnos. Hoy lidero dos equipos de producto en GeoVictoria; en Buk hice crecer un
+  equipo de 4 a 12 ingenieros y bajé su cycle time de ~14 a 5–7 días. Mi convicción más fuerte:
+  la complejidad innecesaria es una deuda, no un activo. Busco claridad sobre qué importa, elimino
+  lo que no aporta y no agrego procesos que nadie necesitó; la misma lógica que aplico al código
+  la aplico al equipo.
+
+experiencia:
+  - empresa: "GeoVictoria – Software de gestión de asistencia y turnos"
+    fechas: "ago 2026 – presente · Santiago, Chile"
+    cargo: "Engineering Manager"
+    logros:
+      - "Lidero dos equipos de producto que enfrentan problemas técnicos similares; alineo prácticas, prioridades y decisiones de arquitectura entre ambos para reutilizar soluciones en vez de duplicarlas."
+      - "Impulsé un sistema de monitoreo con métricas, alertas y dashboards para detectar degradaciones e incidentes en producción antes de que lleguen a los clientes."
+      - "Lideré el desarrollo de un optimizador de turnos que genera automáticamente las mallas de turnos de clientes con miles de trabajadores, procesando grupos en paralelo."
+      - "Gestiono a las personas de ambos equipos: 1:1, feedback, planificación de capacidad y ceremonias ágiles, con cierres de sprint junto a Producto y negocio."
+
+  - empresa: "Buk – Software de Recursos Humanos"
+    fechas: "feb 2023 – jun 2026 · Santiago, Chile"
+    cargo: "Staff Engineer"
+    logros:
+      - "Diseñé y lideré la entrega del módulo Outputs: el sistema que genera archivos financieros para las ~20.000 empresas que usan Buk en Latinoamérica. Comenzó como funcionalidad opcional en México; hoy es obligatorio en Chile, Colombia, México y Perú."
+      - "Fui el referente técnico de las épicas y misiones del equipo durante los 3 años como Staff: desde la definición del problema de negocio hasta la solución técnica, colaborando directamente con el PM en cada iniciativa."
+      - "Diseñé y adapté el proceso de entrevistas técnicas del equipo a lo largo de los años, incluyendo el ejercicio práctico y la pauta de evaluación utilizados como estándar en el área de ingeniería."
+      - "Hice mentoría a ingenieros de distintos equipos; entre ellos uno que terminó creando la Guild de IA de la empresa e implementando su propia solución con impacto real."
+      - "Diseñé y facilité talleres de TDD y performance para 4+ equipos; varios de los patrones introducidos quedaron como práctica estándar en el área. Presentador recurrente en Outputs: University, el espacio de transferencia técnica del área de ingeniería."
+      - "Gestioné el proyecto de la Malla de Seguridad de Performance: una herramienta on-demand para identificar y aislar cuellos de botella; su uso permitió reducir un job crítico de 2.5 horas a 15 minutos."
+      - "Llevé adelante una migración masiva de datos, creando cerca de 2.4 millones de registros de forma controlada y sin impacto en producción."
+
+  - empresa: "Buk – Software de Recursos Humanos"
+    fechas: "feb 2021 – ene 2023 · Santiago, Chile"
+    cargo: "Líder Técnico (Engineering Manager)"
+    logros:
+      - "Lideré un equipo que creció de 4 a 12 personas, con el día a día dividido entre coordinación de personas, revisión de PRs, impulso de carreras y seguimiento del plan técnico."
+      - "Reduje el cycle time del equipo de ~14 días a 5–7 días, con seguimiento continuo vía DORA metrics a lo largo del período."
+      - "Conduje 1:1 periódicos y evaluaciones semestrales basadas en datos de sprint reviews; durante el período varios ingenieros pasaron de Junior a Mid, varios de Mid a Senior, y dos llegaron a Staff."
+      - "Para desbloquear al equipo, primero entendía qué estaba fallando: en el 80% de los casos era desconocimiento sobre el problema o la solución; en el 20% restante, sobreestimación o mal planeamiento; basado en datos de sprint reviews y resúmenes de 1:1."
+      - "Transformé el proceso de onboarding: de un sistema sin estructura a uno con cursos internos, sistema de buddy asignado y documentación de procesos; los nuevos ingenieros contribuían al producto desde las primeras semanas."
+      - "Consolidé la lógica de remuneraciones dispersa en un módulo cohesivo; el refactor dio lugar a submódulos independientes que hoy son pilares del producto: nómina electrónica, cálculos y finiquitos."
+      - "Entregué comprobantes parciales y quincenales coordinando al equipo desde el diseño hasta el deploy, alineado con los objetivos de negocio en Colombia."
+
+  - empresa: "Buk – Software de Recursos Humanos"
+    fechas: "jun 2019 – ene 2021 · Santiago, Chile"
+    cargo: "Desarrollador de Software"
+    logros:
+      - "Implementé el Simulador de Sueldos Netos (backend Rails + UI Vue.js): un algoritmo de búsqueda binaria para calcular el sueldo líquido a partir del bruto, con alta precisión numérica en un dominio financiero crítico. Hoy lo usan equipos de RRHH en toda Latinoamérica para simular compensaciones antes de contratar."
+      - "Introduje `parallel_tests` para escalar horizontalmente el pipeline de CI, reduciendo los tiempos de ejecución de ~35 a ~5 minutos (una mejora de 7×) sin salir del presupuesto de infraestructura existente."
+
+  - empresa: "Tecnosmart SpA"
+    fechas: "feb 2017 – may 2019 · Santiago, Chile"
+    cargo: "Desarrollador Full Stack"
+    logros:
+      - "Diseñé e implementé el sistema de visualización de tráfico en tiempo real para Mallplaza: arquitectura completa desde sensores hasta 3 totems de display en Mall Plaza Los Dominicos; sigue operativo hoy, con unas 300–400 personas que lo ven a diario."
+      - "Desarrollador principal en proyectos de gestión empresarial para Lipigas, llevando cada uno end to end con Python/Django: diseño, backend, QA y entrega al cliente."
+
+bloques:
+  - titulo: Liderazgo
+    items:
+      - ["Gestión de personas", "1:1 · feedback · evaluaciones de desempeño · planes de carrera"]
+      - ["Contratación y desarrollo", "entrevistas técnicas · mentoría · coaching · onboarding · talleres"]
+      - ["Entrega y planificación", "roadmap con Producto · Agile · Scrum · sprints · DORA metrics · cycle time"]
+      - ["Calidad de ingeniería", "TDD · code reviews · postmortems · deuda técnica · Diataxis"]
+  - titulo: Habilidades técnicas
+    items:
+      - ["Lenguajes", "Ruby (principal) · JavaScript · Python · SQL"]
+      - ["Frameworks", "Ruby on Rails · Vue.js · Django"]
+      - ["Arquitectura", "diseño de sistemas · APIs REST · webhooks · colas de mensajes"]
+      - ["Infraestructura", "AWS · GCP · Kubernetes · Docker · CI/CD"]
+      - ["Bases de datos", "PostgreSQL · MySQL · Redis"]
+      - ["Observabilidad", "monitoreo · alertas · memory_profiler · stackprof"]
+      - ["IA aplicada", "Claude Code · Windsurf · LLMs · agentes · prompting estructurado"]
+      - ["Herramientas", "Jira · Looker Studio · Git"]
+
+idiomas:
+  - ["Español", "Nativo"]
+  - ["Inglés", "Avanzado — Certificado EF", "https://cert.efset.org/jJ6pvs"]
+
+educacion:
+  institucion: ["Inst. Univ. Tec.", "Federico Rivero Palacios"]
+  detalle: ["Ingeniería en Informática", "2011 – 2016 · Venezuela"]

@@ -1,0 +1,96 @@
+archivo: CV_Ezequiel_Ramirez_SWE_Senior_EN
+idioma: en
+titulo_doc: "Ezequiel Ramírez García — Senior Software Engineer · Staff Engineer — Resume"
+nombre: ["Ezequiel Amador", "Ramírez García"]
+titular: ["Senior Software Engineer", "Staff Engineer · Full Stack", "Ruby on Rails · Python"]
+etiquetas:
+  contacto: Contact
+  perfil: Profile
+  experiencia: Work experience
+  idiomas: Languages
+  educacion: Education
+contacto:
+  - { texto: "ezeram94@gmail.com", url: "mailto:ezeram94@gmail.com" }
+  - { texto: "linkedin.com/in/ezequiel-amador-ramirez-garcia", url: "https://www.linkedin.com/in/ezequiel-amador-ramirez-garcia/" }
+  - { texto: "holacoma.github.io", url: "https://holacoma.github.io/en/" }
+  - { texto: "Santiago, Chile" }
+
+perfil: >-
+  Full stack software engineer with nearly 10 years building B2B SaaS products with Ruby on Rails,
+  Vue.js and Python, used by thousands of companies across Latin America; 3 years as Staff Engineer
+  and currently Engineering Manager at GeoVictoria, still hands-on. When I face a complex problem,
+  my first instinct is to find the pattern: almost no problem is entirely new; only the exact
+  conditions change. When information is missing, a small prototype is more useful than any
+  assumption. The technical plan comes before the code: for an API, I start with the contract; for
+  a bug, I replicate it in a test first. Writing the code is the last step.
+
+experiencia:
+  - empresa: "GeoVictoria – Workforce Management SaaS"
+    fechas: "Aug 2026 – Present · Santiago, Chile"
+    cargo: "Engineering Manager"
+    logros:
+      - "Lead two product teams with similar technical problems while staying hands-on in technical design, architecture and code review, aligning reusable solutions across both."
+      - "Led the design of a monitoring system (metrics, alerts and dashboards) to detect production degradation and incidents before they impact customers."
+      - "Led the development of a shift scheduling optimizer (solver) that automatically builds shift schedules for customers with thousands of employees, with parallel processing by group."
+
+  - empresa: "Buk – HR Software"
+    fechas: "Feb 2023 – Jun 2026 · Santiago, Chile"
+    cargo: "Staff Engineer"
+    logros:
+      - "Designed and delivered the Outputs module: the system that generates financial files for ~20,000 companies across Buk's Latin American footprint. Started as an optional feature in Mexico with 1,000 clients; today it is mandatory across Chile, Colombia, Mexico and Peru."
+      - "Designed and delivered the Performance Safety Net: an on-demand tool using `memory_profiler` and `stackprof` to isolate the exact source of performance degradation. Its first real-world use cut a critical payroll background job from 2.5 hours to 15 minutes."
+      - "Led a large-scale data migration, creating approximately 2.4 million records in a controlled way with no impact on production."
+      - "Led the technical design of the team's epics over 3 years as Staff Engineer: from business problem definition through to the technical solution, working closely with the Product Manager on each initiative."
+      - "Mentored engineers across different teams, including one who went on to found the company's AI Guild and ship their own solution with real business impact."
+
+  - empresa: "Buk – HR Software"
+    fechas: "Feb 2021 – Jan 2023 · Santiago, Chile"
+    cargo: "Engineering Manager / Tech Lead"
+    logros:
+      - "Led the Colombia Payroll team as it grew from 4 to 12 engineers, splitting time between people coordination, PR reviews, career development and delivery tracking."
+      - "Ran regular 1-on-1s and semi-annual reviews based on sprint review data; during the period several engineers moved from Junior to Mid, several from Mid to Senior, and two reached Staff."
+      - "Consolidated dispersed payroll logic into a cohesive module; the refactor gave rise to independent sub-modules that are now core pillars of the product: electronic payroll, calculations and severance."
+      - "Delivered partial and bi-weekly pay slips coordinating the team from design through to deployment; a critical feature for the payroll flow in Colombia."
+
+  - empresa: "Buk – HR Software"
+    fechas: "Jun 2019 – Jan 2021 · Santiago, Chile"
+    cargo: "Software Developer"
+    logros:
+      - "Built the Net Salary Simulator (Rails backend + Vue.js UI): a binary search algorithm to calculate net salary from a given gross, with high numerical precision in a critical financial domain. Now used by HR teams across Latin America to simulate compensation before hiring."
+      - "Introduced `parallel_tests` to horizontally scale the CI pipeline, cutting test suite execution from ~35 to ~5 minutes (a 7× improvement) while staying within the existing infrastructure budget."
+      - "Was the first to introduce custom functions into the system's Dentaku expression engine, starting with `periodo_anterior`, opening a new extensibility layer for payroll formulas without modifying the core."
+
+  - empresa: "Tecnosmart SpA"
+    fechas: "Feb 2017 – May 2019 · Santiago, Chile"
+    cargo: "Full Stack Developer"
+    logros:
+      - "Designed and built a real-time traffic visualization system for Mallplaza: full architecture from sensors to 3 display totems at Mall Plaza Los Dominicos; still running today, seen by ~300–400 people daily."
+      - "Led end-to-end development of enterprise management systems for Lipigas with Python/Django: design, backend, QA and client handoff."
+
+bloques:
+  - titulo: Technical skills
+    items:
+      - ["Languages", "Ruby (main) · JavaScript · Python · SQL"]
+      - ["Frameworks", "Ruby on Rails · Vue.js · Django"]
+      - ["Architecture", "system design · REST APIs · webhooks · message queues · module architecture"]
+      - ["Infrastructure", "AWS · GCP · Kubernetes · Docker · CI/CD"]
+      - ["Databases", "PostgreSQL · MySQL · Redis · ActiveRecord"]
+  - titulo: Testing & performance
+    items:
+      - ["Testing", "Minitest (main) · RSpec · TDD · unit · integration · parallel_tests"]
+      - ["Performance", "memory_profiler · stackprof · job optimization · data migrations"]
+      - ["Observability", "monitoring · alerting · regression detection"]
+  - titulo: Methodologies & other
+    items:
+      - ["Methodologies", "Agile · Scrum · technical design · postmortems · DORA metrics · Diataxis"]
+      - ["Leadership", "mentoring · technical workshops · code reviews · hiring · team management"]
+      - ["Applied AI", "Claude Code · Windsurf · LLMs · agents · structured prompting"]
+      - ["Other", "Git · Dentaku · formula engines"]
+
+idiomas:
+  - ["Spanish", "Native"]
+  - ["English", "Advanced — EF Certificate", "https://cert.efset.org/jJ6pvs"]
+
+educacion:
+  institucion: ["Inst. Univ. Tec.", "Federico Rivero Palacios"]
+  detalle: ["Computer Engineering", "2011 – 2016 · Venezuela"]

@@ -1,0 +1,96 @@
+archivo: CV_Ezequiel_Ramirez_SWE_Senior
+idioma: es
+titulo_doc: "Ezequiel Ramírez García — Senior Software Engineer · Staff Engineer — CV"
+nombre: ["Ezequiel Amador", "Ramírez García"]
+titular: ["Senior Software Engineer", "Staff Engineer · Full Stack", "Ruby on Rails · Python"]
+etiquetas:
+  contacto: Contacto
+  perfil: Perfil profesional
+  experiencia: Experiencia profesional
+  idiomas: Idiomas
+  educacion: Educación
+contacto:
+  - { texto: "ezeram94@gmail.com", url: "mailto:ezeram94@gmail.com" }
+  - { texto: "linkedin.com/in/ezequiel-amador-ramirez-garcia", url: "https://www.linkedin.com/in/ezequiel-amador-ramirez-garcia/" }
+  - { texto: "holacoma.github.io", url: "https://holacoma.github.io/es/" }
+  - { texto: "Santiago, Chile" }
+
+perfil: >-
+  Ingeniero de software full stack con casi 10 años construyendo productos SaaS B2B con Ruby on
+  Rails, Vue.js y Python, usados por miles de empresas en Latinoamérica; 3 años como Staff
+  Engineer y hoy Engineering Manager en GeoVictoria, sin dejar lo técnico. Frente a un problema
+  complejo, mi primer instinto es buscar el patrón: casi ningún problema es completamente nuevo;
+  solo cambian las condiciones. Cuando falta información, un prototipo pequeño es más útil que
+  cualquier suposición. El plan técnico va antes que el código: si hay que construir una API,
+  empiezo por el contrato; si hay un bug, lo primero es replicarlo en un test. Codear es lo último.
+
+experiencia:
+  - empresa: "GeoVictoria – Software de gestión de asistencia y turnos"
+    fechas: "ago 2026 – presente · Santiago, Chile"
+    cargo: "Engineering Manager"
+    logros:
+      - "Lidero dos equipos de producto con problemas técnicos similares y me mantengo hands-on en diseño técnico, arquitectura y revisión de código, alineando soluciones reutilizables entre ambos."
+      - "Lideré el diseño de un sistema de monitoreo (métricas, alertas y dashboards) para detectar degradaciones e incidentes en producción antes de que impacten a los clientes."
+      - "Lideré el desarrollo de un optimizador de turnos (solver) que genera automáticamente mallas de turnos para clientes con miles de trabajadores, con procesamiento en paralelo por grupos."
+
+  - empresa: "Buk – Software de Recursos Humanos"
+    fechas: "feb 2023 – jun 2026 · Santiago, Chile"
+    cargo: "Staff Engineer"
+    logros:
+      - "Diseñé y entregué el módulo Outputs: el sistema que genera archivos financieros para las ~20.000 empresas que usan Buk en Latinoamérica. Comenzó como funcionalidad opcional en México con 1.000 clientes; hoy es obligatorio en Chile, Colombia, México y Perú."
+      - "Diseñé y entregué la Malla de Seguridad de Performance: una herramienta on-demand con `memory_profiler` y `stackprof` para identificar el origen exacto de la degradación. En su primer uso real, redujo un job crítico de remuneraciones de 2.5 horas a 15 minutos."
+      - "Llevé adelante una migración masiva de datos, creando cerca de 2.4 millones de registros de forma controlada y sin impacto en producción."
+      - "Arquitecté el diseño técnico de las épicas del equipo durante los 3 años como Staff: desde la definición del problema de negocio hasta la solución técnica, en colaboración directa con el PM en cada iniciativa."
+      - "Hice mentoría a ingenieros de distintos equipos, entre ellos uno que terminó creando la Guild de IA de la empresa e implementando su propia solución con impacto real."
+
+  - empresa: "Buk – Software de Recursos Humanos"
+    fechas: "feb 2021 – ene 2023 · Santiago, Chile"
+    cargo: "Líder Técnico (Engineering Manager)"
+    logros:
+      - "Lideré el equipo de Remuneraciones Colombia mientras crecía de 4 a 12 personas, con el día a día dividido entre coordinación de personas, revisión de PRs, impulso de carreras y seguimiento del plan técnico."
+      - "Conduje 1:1 periódicos y evaluaciones semestrales basadas en datos de sprint reviews; durante el período varios ingenieros pasaron de Junior a Mid, varios de Mid a Senior, y dos llegaron a Staff."
+      - "Consolidé la lógica de remuneraciones dispersa en un módulo cohesivo; el refactor dio lugar a submódulos independientes que hoy son pilares del producto: nómina electrónica, cálculos y finiquitos."
+      - "Implementé soporte para comprobantes parciales y quincenales, coordinando al equipo desde el diseño hasta el deploy; funcionalidad clave para el flujo de pagos en Colombia."
+
+  - empresa: "Buk – Software de Recursos Humanos"
+    fechas: "jun 2019 – ene 2021 · Santiago, Chile"
+    cargo: "Desarrollador de Software"
+    logros:
+      - "Implementé el Simulador de Sueldos Netos (backend Rails + UI Vue.js): un algoritmo de búsqueda binaria para calcular el sueldo líquido a partir del bruto, con alta precisión numérica en un dominio financiero crítico. Hoy lo usan equipos de RRHH en toda Latinoamérica para simular compensaciones antes de contratar."
+      - "Introduje `parallel_tests` para escalar horizontalmente la suite de tests, reduciendo los tiempos del pipeline de integración continua de ~35 a ~5 minutos (una mejora de 7×), sin salir del presupuesto de infraestructura existente."
+      - "Fui el primero en introducir funciones personalizadas en el motor de expresiones Dentaku del sistema, comenzando con `periodo_anterior`, y abrí una nueva capa de extensibilidad para las fórmulas de remuneraciones sin modificar el core."
+
+  - empresa: "Tecnosmart SpA"
+    fechas: "feb 2017 – may 2019 · Santiago, Chile"
+    cargo: "Desarrollador Full Stack"
+    logros:
+      - "Diseñé e implementé el sistema de visualización de tráfico en tiempo real para Mallplaza: arquitectura completa desde sensores hasta 3 totems de display en Mall Plaza Los Dominicos; sigue operativo hoy, con unas 300–400 personas que lo ven a diario."
+      - "Desarrollador principal en proyectos de gestión empresarial para Lipigas, llevando cada uno end to end con Python/Django: diseño, backend, QA y entrega al cliente."
+
+bloques:
+  - titulo: Habilidades técnicas
+    items:
+      - ["Lenguajes", "Ruby (principal) · JavaScript · Python · SQL"]
+      - ["Frameworks", "Ruby on Rails · Vue.js · Django"]
+      - ["Arquitectura", "diseño de sistemas · APIs REST · webhooks · colas de mensajes · arquitectura de módulos"]
+      - ["Infraestructura", "AWS · GCP · Kubernetes · Docker · CI/CD"]
+      - ["Bases de datos", "PostgreSQL · MySQL · Redis · ActiveRecord"]
+  - titulo: Testing y performance
+    items:
+      - ["Testing", "Minitest (principal) · RSpec · TDD · unitarios · integración · parallel_tests"]
+      - ["Performance", "memory_profiler · stackprof · optimización de jobs · migraciones de datos"]
+      - ["Observabilidad", "monitoreo · alertas · detección de regresiones"]
+  - titulo: Metodologías y otros
+    items:
+      - ["Metodologías", "Agile · Scrum · diseño técnico · postmortems · DORA metrics · Diataxis"]
+      - ["Liderazgo", "mentoría · talleres técnicos · code reviews · contratación · gestión de equipos"]
+      - ["IA aplicada", "Claude Code · Windsurf · LLMs · agentes · prompting estructurado"]
+      - ["Otros", "Git · Dentaku · motores de fórmulas"]
+
+idiomas:
+  - ["Español", "Nativo"]
+  - ["Inglés", "Avanzado — Certificado EF", "https://cert.efset.org/jJ6pvs"]
+
+educacion:
+  institucion: ["Inst. Univ. Tec.", "Federico Rivero Palacios"]
+  detalle: ["Ingeniería en Informática", "2011 – 2016 · Venezuela"]

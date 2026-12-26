@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="<%= cv["idioma"] %>">
+<head>
+<meta charset="utf-8">
+<title><%= h cv["titulo_doc"] %></title>
+<meta name="author" content="<%= h cv["nombre"].join(" ") %>">
+<style>
+  @font-face {
+    font-family: "Inter";
+    src: url("../fuentes/InterVariable.woff2") format("woff2");
+    font-weight: 100 900;
+    font-display: block;
+  }
+  /* sin margen de página: el lateral oscuro llega al borde; el aire de arriba y abajo
+     lo da el padding del body, repetido en cada página con box-decoration-break */
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html {
+    background: linear-gradient(to right, #1e293b 0 246px, #fff 246px 100%);
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  body {
+    width: 794px;
+    font-family: "Inter", sans-serif;
+    /* sin ligaduras: los extractores de texto (ATS, IA) leen letras sueltas, no glifos combinados */
+    font-variant-ligatures: none;
+    font-feature-settings: "liga" 0, "calt" 0;
+    color: #374151;
+    display: grid;
+    grid-template-columns: 246px 548px;
+    grid-template-rows: auto 1fr;
+    grid-template-areas: "identidad principal" "lateral principal";
+    padding: 38px 0 30px;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+  a { color: inherit; text-decoration: none; }
+
+  /* Columna lateral */
+  .identidad, .lateral { padding: 0 20px; color: #94a3b8; }
+  .identidad { grid-area: identidad; }
+  .lateral { grid-area: lateral; }
+  .nombre { font-size: 21px; font-weight: 700; line-height: 1.2; color: #fff; }
+  .titular { margin-top: 12px; font-size: 9px; font-weight: 600; line-height: 1.9; color: #c9843a; text-transform: uppercase; letter-spacing: .4px; }
+  .bloque { border-top: 1px solid rgba(201, 132, 58, .38); margin-top: 18px; padding-top: 18px; }
+  .h-lateral { font-size: 8.7px; font-weight: 700; color: #c9843a; text-transform: uppercase; letter-spacing: .4px; margin-bottom: 12px; break-after: avoid; }
+  /* una URL cortada en dos líneas pierde el guion al extraer el texto: va siempre en una línea */
+  .contacto li { list-style: none; font-size: 10px; line-height: 1.5; color: #f1f5f9; margin-bottom: 4px; white-space: nowrap; }
+  .contacto li.largo { font-size: 8.6px; }
+  .item { margin-bottom: 9px; break-inside: avoid; }
+  .item-titulo { font-size: 10px; font-weight: 600; color: #f1f5f9; line-height: 1.5; }
+  .item-valor { font-size: 10px; line-height: 1.5; }
+  .idioma { display: flex; justify-content: space-between; gap: 8px; font-size: 10.66px; color: #e2e8f0; margin-bottom: 8px; }
+  .idioma span:last-child { font-size: 10px; color: #c9843a; text-align: right; }
+  .educacion-titulo { font-size: 10.66px; font-weight: 600; color: #e2e8f0; line-height: 1.5; }
+  .educacion-detalle { font-size: 10px; line-height: 1.6; margin-top: 4px; }
+
+  /* Columna principal */
+  .principal { grid-area: principal; padding: 0 22px; }
+  .seccion + .seccion { margin-top: 16px; }
+  .h-principal { font-size: 8.7px; font-weight: 700; color: #111827; text-transform: uppercase; letter-spacing: .4px; padding-bottom: 6px; border-bottom: 1.5px solid #c9843a; margin-bottom: 11px; break-after: avoid; }
+  .perfil { font-size: 11.2px; line-height: 1.62; color: #4b5563; }
+  .empleo { margin-bottom: 12px; }
+  .empleo-cabecera { break-inside: avoid; break-after: avoid; }
+  .empleo-linea { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+  .empresa { font-size: 12px; font-weight: 600; color: #111827; }
+  .fechas { font-size: 9.33px; color: #6b7280; white-space: nowrap; }
+  .cargo { font-size: 10.66px; font-weight: 600; color: #8a5510; margin: 2px 0 6px; }
+  .logros { padding-left: 13px; }
+  .logros li { font-size: 10.66px; line-height: 1.45; margin-bottom: 4px; break-inside: avoid; }
+  .logros li::marker { font-size: 9px; color: #6b7280; }
+  code { font-family: Consolas, "DejaVu Sans Mono", monospace; font-size: 10px; background: #f1f5f9; border-radius: 2px; padding: 0 3px; }
+</style>
+</head>
+<body>
+  <header class="identidad">
+    <h1 class="nombre"><%= cv["nombre"].map { h _1 }.join("<br>") %></h1>
+    <p class="titular"><%= cv["titular"].map { h _1 }.join("<br>") %></p>
+    <section class="bloque">
+      <h2 class="h-lateral"><%= h cv["etiquetas"]["contacto"] %></h2>
+      <ul class="contacto">
+<% cv["contacto"].each do |c| -%>
+        <li<%= ' class="largo"' if c["texto"].length > 36 %>><% if c["url"] %><a href="<%= h c["url"] %>"><%= h c["texto"] %></a><% else %><%= h c["texto"] %><% end %></li>
+<% end -%>
+      </ul>
+    </section>
+  </header>
+
+  <main class="principal">
+    <section class="seccion">
+      <h2 class="h-principal"><%= h cv["etiquetas"]["perfil"] %></h2>
+      <p class="perfil"><%= texto cv["perfil"].strip %></p>
+    </section>
+    <section class="seccion">
+      <h2 class="h-principal"><%= h cv["etiquetas"]["experiencia"] %></h2>
+<% cv["experiencia"].each do |e| -%>
+      <article class="empleo">
+        <div class="empleo-cabecera">
+          <div class="empleo-linea"><h3 class="empresa"><%= h e["empresa"] %></h3><span class="fechas"><%= h e["fechas"] %></span></div>
+          <p class="cargo"><%= h e["cargo"] %></p>
+        </div>
+        <ul class="logros">
+<% e["logros"].each do |l| -%>
+          <li><%= texto l %></li>
+<% end -%>
+        </ul>
+      </article>
+<% end -%>
+    </section>
+  </main>
+
+  <aside class="lateral">
+<% cv["bloques"].each do |b| -%>
+    <section class="bloque">
+      <h2 class="h-lateral"><%= h b["titulo"] %></h2>
+<% b["items"].each do |titulo, valor| -%>
+      <div class="item"><p class="item-titulo"><%= h titulo %></p><p class="item-valor"><%= h valor %></p></div>
+<% end -%>
+    </section>
+<% end -%>
+    <section class="bloque">
+      <h2 class="h-lateral"><%= h cv["etiquetas"]["idiomas"] %></h2>
+<% cv["idiomas"].each do |idioma, nivel, url| -%>
+      <p class="idioma"><span><%= h idioma %></span><span><% if url %><a href="<%= h url %>"><%= h nivel %></a><% else %><%= h nivel %><% end %></span></p>
+<% end -%>
+    </section>
+    <section class="bloque">
+      <h2 class="h-lateral"><%= h cv["etiquetas"]["educacion"] %></h2>
+      <p class="educacion-titulo"><%= cv["educacion"]["institucion"].map { h _1 }.join("<br>") %></p>
+      <p class="educacion-detalle"><%= cv["educacion"]["detalle"].map { h _1 }.join("<br>") %></p>
+    </section>
+  </aside>
+</body>
+</html>
